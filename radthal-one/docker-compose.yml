@@ -16,7 +16,7 @@ services:
   # Prepare les dossiers (ils appartiennent a l'utilisateur 1000, celui du noeud), cree le mot de passe interne de ckpool
   # et le declare au noeud, puis s'arrete. Sans danger si on le relance.
   init:
-    image: ghcr.io/bryancarterdouglas/radthal-interface:0.1.6
+    image: ghcr.io/bryancarterdouglas/radthal-interface:0.1.7
     user: "0:0"
     restart: "no"
     command: ["python", "/app/init.py"]
@@ -29,7 +29,7 @@ services:
   # Le noeud Radthal (bitcoind). Deux ports sont ouverts : 9333 (le reseau Radthal) et 3333 (les mineurs, pour ton reseau
   # local seulement : ne le redirige jamais depuis ta box). Le RPC reste a l'interieur : ni ckpool ni les pages ne passent par l'exterieur.
   node:
-    image: ghcr.io/bryancarterdouglas/radthal:0.1.6
+    image: ghcr.io/bryancarterdouglas/radthal:0.1.7
     user: "1000:1000"
     restart: on-failure
     # bitcoind a besoin de temps pour sauvegarder son etat a l'arret
@@ -58,7 +58,7 @@ services:
   # ckpool : le serveur de minage en solo. Meme reseau que le noeud (il lui parle en local) ; son mot de passe vient du secret
   # cree par le service init. 98 % de chaque bloc vont a l'adresse rdt1... du mineur (son nom d'utilisateur), 2 % au developpeur.
   ckpool:
-    image: ghcr.io/bryancarterdouglas/radthal-ckpool:0.1.6
+    image: ghcr.io/bryancarterdouglas/radthal-ckpool:0.1.7
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 10s
@@ -72,7 +72,7 @@ services:
 
   # Les pages : meme reseau que le noeud (elles lui parlent en local) ; elles lisent son cookie RPC en lecture seule.
   web:
-    image: ghcr.io/bryancarterdouglas/radthal-interface:0.1.6
+    image: ghcr.io/bryancarterdouglas/radthal-interface:0.1.7
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 5s

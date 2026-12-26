@@ -2,12 +2,12 @@ manifestVersion: 1.1
 id: radthal-one
 category: bitcoin
 name: Radthal
-version: "0.3.8"
+version: "0.3.9"
 tagline: Noeud, minage et pages Radthal, prets a l'emploi
 description: >-
   Un noeud complet Radthal (fork experimental de Bitcoin Core) qui s'installe en un clic : rien a compiler, rien a copier sur l'Umbrel. L'application lance le noeud, le serveur de minage ckpool et les pages, avec un menu en haut : Noeud (blocs, synchronisation, pairs avec un pseudo et leur origine, jamais leur adresse), Tableau de bord, Mempool, ckpool (mineurs et reglages de connexion), Portefeuille (recevoir et envoyer des RDT) et Horodatage. Pour miner, branche un mineur SHA-256 (Avalon, Antminer, Bitaxe...) sur le port 3333 de l'Umbrel avec ton adresse rdt1 comme nom d'utilisateur : la page ckpool donne les reglages. Le port 3333 sert uniquement a ton reseau local : ne le redirige jamais depuis ta box. Si tu as deja un noeud Radthal sur cet Umbrel (les applications Radthal Node, Dashboard, Wallet...), arrete-le avant d'installer celle-ci : les deux ne peuvent pas utiliser le meme port 9333.
 releaseNotes: >-
-  Securite : les pages refusent maintenant les noms de site inconnus et les requetes venues d'un autre site, ajoutent les protections du navigateur et coupent les connexions qui ne disent rien. Un nom de portefeuille avec espace ou accent ne fait plus planter les pages, et un petit defaut du menu commun est corrige. Le noeud, ses regles et ses donnees ne changent pas ; il redemarre pendant la mise a jour (environ 2 minutes) et tes mineurs se reconnectent tout seuls. Si tu ouvres l'application avec ton propre nom de domaine, une page d'erreur 421 peut apparaitre : ouvre-la avec l'adresse de ton Umbrel (umbrel.local ou son adresse IP).
+  Noeud : il ne contacte plus du tout les adresses fixes de Bitcoin, l'avertissement trompeur de 856 Go au demarrage disparait, et la version exacte de Bitcoin Core et de ckpool est maintenant verifiee a la fabrication. Les pages refusent les noms de site inconnus et les requetes venues d'un autre site. Les regles du reseau et tes donnees ne changent pas ; le noeud redemarre pendant la mise a jour (environ 2 minutes) et tes mineurs se reconnectent tout seuls. Si tu ouvres l'application avec ton propre nom de domaine, une page d'erreur 421 peut apparaitre : ouvre-la avec l'adresse de ton Umbrel (umbrel.local ou son adresse IP).
 developer: Radthal Community
 website: https://github.com/bryancarterdouglas/Umbrel-radthal
 dependencies: []

@@ -2,12 +2,12 @@ manifestVersion: 1.1
 id: radthal-one
 category: bitcoin
 name: Radthal
-version: "0.4.0"
+version: "0.4.1"
 tagline: Noeud, minage et pages Radthal, prets a l'emploi
 description: >-
   Un noeud complet Radthal (fork experimental de Bitcoin Core) qui s'installe en un clic : rien a compiler, rien a copier sur l'Umbrel. L'application lance le noeud, le serveur de minage ckpool et les pages, avec un menu en haut : Noeud (blocs, synchronisation, pairs avec un pseudo et leur origine, jamais leur adresse), Tableau de bord, Mempool, ckpool (mineurs et reglages de connexion), Portefeuille (recevoir et envoyer des RDT) et Horodatage. Pour miner, branche un mineur SHA-256 (Avalon, Antminer, Bitaxe...) sur le port 3333 de l'Umbrel avec ton adresse rdt1 comme nom d'utilisateur : la page ckpool donne les reglages. Le port 3333 sert uniquement a ton reseau local : ne le redirige jamais depuis ta box. Si tu as deja un noeud Radthal sur cet Umbrel (les applications Radthal Node, Dashboard, Wallet...), arrete-le avant d'installer celle-ci : les deux ne peuvent pas utiliser le meme port 9333.
 releaseNotes: >-
-  Nouvelle presentation des pages : sur telephone, le menu passe en bas de l'ecran et les tableaux deviennent des cartes ; des bulles « ? » expliquent les mots difficiles, les rubriques se replient et les messages d'erreur sont plus clairs. Les reperes sont en turquoise, l'orange reste pour ce qu'on touche. Le noeud, les regles du reseau et tes donnees ne changent pas ; le noeud redemarre pendant la mise a jour (environ 2 minutes) et tes mineurs se reconnectent tout seuls.
+  Nouvelle piece Radthal, gravee : elle est l'icone de l'application et le logo de toutes les pages. Sur la page Noeud, elle tourne : fais-la glisser avec le doigt ou la souris. Le noeud, les regles du reseau et tes donnees ne changent pas ; le noeud redemarre pendant la mise a jour (environ 2 minutes) et tes mineurs se reconnectent tout seuls.
 developer: Radthal Community
 website: https://github.com/bryancarterdouglas/Umbrel-radthal
 dependencies: []
